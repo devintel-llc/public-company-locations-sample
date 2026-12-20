@@ -1,0 +1,58 @@
+FREE SAMPLE TERMS
+These sample files are provided by Devintel LLC so you can evaluate DevIntel Public-Company Locations.
+Your use of them is governed by the DevIntel Data License: https://devintel.io/data-license
+Keep this file with the data.
+
+DATA NOTICE
+Public-Company Locations, DevIntel (Devintel LLC) - https://devintel.io
+
+These files contain data about companies listed on US stock exchanges and
+their physical locations, compiled by Devintel LLC from open and public
+sources. DevIntel modified the data: it was compiled into one table, each
+location was matched to the listed company behind it, records of the same
+place were merged, addresses without coordinates were geocoded, and building
+polygons were added.
+
+Parts of the data are made available under the Community Data License
+Agreement - Permissive, Version 2.0. The text of that agreement is at
+https://cdla.dev/permissive-2-0/.
+
+Building polygons and the poi_entity_id link come from DevIntel POI Data. The
+POI Data notice applies to them:
+https://shop.devintel.io/api/datasets/poi-data/licenses.txt
+
+Company and brand names identify the companies the locations belong to. They
+are the property of their owners, and their use here implies no partnership
+with or endorsement by those companies.
+
+ADDED COLUMNS
+The area, public-record and company columns added in December 2026 also use
+US federal government data (Census Bureau, Bureau of Labor Statistics, EPA,
+Department of Labor, FDA, FDIC and FFIEC, NLRB, Federal Judicial Center,
+USAspending.gov), which is in the public domain, and:
+  - Lobbying figures: Lobbying Disclosure Act reports, Secretary of the
+    Senate and Clerk of the House of Representatives (https://lda.gov).
+  - First-level areas outside the US: Natural Earth (public domain).
+  - Second-level areas outside the US (admin2_code, admin2_name,
+    admin2_level): geoBoundaries, Runfola, D. et al. (2020) geoBoundaries:
+    A global database of political administrative boundaries. PLoS ONE
+    15(4): e0231866 (https://www.geoboundaries.org). Each country's
+    boundaries are under the licence its publisher chose:
+      Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO): BRA, PHL, ZAF.
+      Creative Commons Attribution 3.0 License: ITA, KOR.
+      Creative Commons Attribution 4.0 International (CC BY 4.0): AUS.
+      Data license Germany - Attribution - Version 2.0: DEU.
+      Open Data Commons Public Domain Dedication and License (PDDL) v1.0: CHN.
+      Open Government Canada 2.0: CAN.
+      Open Government Licence v3.0: GBR.
+
+Your rights to use the data are set out in the agreement under which you
+received it (the DevIntel license terms, or the agreement you signed with
+Devintel LLC).
+
+THE DATA IS PROVIDED ON AN "AS IS" BASIS, WITHOUT REPRESENTATIONS, WARRANTIES
+OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT
+LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT,
+MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+Questions: info@devintel.io

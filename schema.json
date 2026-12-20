@@ -1,0 +1,629 @@
+{
+  "fields": [
+    {
+      "name": "location_id",
+      "description": "Identifier of the location row",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "company",
+      "description": "Company name as registered with the SEC",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "ticker",
+      "description": "Primary stock ticker",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "all_tickers",
+      "description": "All tickers of the company, separated by \"; \" (units, warrants and other classes included)",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "exchange",
+      "description": "Exchange of the primary listing: NYSE, Nasdaq, TXSE or CBOE",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "cik",
+      "description": "SEC Central Index Key of the company, 10 digits",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "lei",
+      "description": "Legal Entity Identifier of the company",
+      "fill_pct_full_dataset": "96.8"
+    },
+    {
+      "name": "isin",
+      "description": "ISIN of the primary listing",
+      "fill_pct_full_dataset": "88.7"
+    },
+    {
+      "name": "sic",
+      "description": "SEC Standard Industrial Classification code of the company",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "industry",
+      "description": "Title of the SIC code",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "company_type",
+      "description": "operating company, foreign filer, blank check company, or no annual report on file",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "state_of_incorporation",
+      "description": "State or country of incorporation, as filed with the SEC",
+      "fill_pct_full_dataset": "94.3"
+    },
+    {
+      "name": "fiscal_year_end",
+      "description": "Month and day the fiscal year ends, MMDD",
+      "fill_pct_full_dataset": "99.6"
+    },
+    {
+      "name": "latest_annual_report",
+      "description": "Form of the latest annual report: 10-K, 20-F, 40-F or 10-KT",
+      "fill_pct_full_dataset": "98.1"
+    },
+    {
+      "name": "latest_annual_period",
+      "description": "Period end of the latest annual report",
+      "fill_pct_full_dataset": "98.1"
+    },
+    {
+      "name": "company_website",
+      "description": "Company's main website",
+      "fill_pct_full_dataset": "84.8"
+    },
+    {
+      "name": "brand",
+      "description": "Brand the location trades under",
+      "fill_pct_full_dataset": "91.0"
+    },
+    {
+      "name": "location_name",
+      "description": "Name of the location",
+      "fill_pct_full_dataset": "97.0"
+    },
+    {
+      "name": "store_number",
+      "description": "Company's own store or branch number",
+      "fill_pct_full_dataset": "70.3"
+    },
+    {
+      "name": "location_type",
+      "description": "Kind of location, e.g. fast_food, branch, fuel, atm, hotel",
+      "fill_pct_full_dataset": "96.0"
+    },
+    {
+      "name": "unstaffed_point",
+      "description": "True for ATMs, charge points, parcel lockers and other points without staff",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "detail_level",
+      "description": "full: a store-level record with its attributes; basic: an office or site with address and coordinates only",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "address",
+      "description": "Street address of the location",
+      "fill_pct_full_dataset": "97.9"
+    },
+    {
+      "name": "city",
+      "description": "City",
+      "fill_pct_full_dataset": "94.0"
+    },
+    {
+      "name": "state",
+      "description": "State, province or region code",
+      "fill_pct_full_dataset": "85.0"
+    },
+    {
+      "name": "postcode",
+      "description": "Postal code",
+      "fill_pct_full_dataset": "81.9"
+    },
+    {
+      "name": "country",
+      "description": "Country, ISO 3166-1 alpha-2",
+      "fill_pct_full_dataset": "99.8"
+    },
+    {
+      "name": "latitude",
+      "description": "Latitude, WGS84",
+      "fill_pct_full_dataset": "98.2"
+    },
+    {
+      "name": "longitude",
+      "description": "Longitude, WGS84",
+      "fill_pct_full_dataset": "98.2"
+    },
+    {
+      "name": "building_polygon",
+      "description": "Outline of the building at or nearest to the location, WKT",
+      "fill_pct_full_dataset": "76.9"
+    },
+    {
+      "name": "poi_entity_id",
+      "description": "Id of the same place in the DevIntel Global POI dataset",
+      "fill_pct_full_dataset": "69.6"
+    },
+    {
+      "name": "phone",
+      "description": "Phone number of the location",
+      "fill_pct_full_dataset": "53.1"
+    },
+    {
+      "name": "website",
+      "description": "Web page of the location",
+      "fill_pct_full_dataset": "66.3"
+    },
+    {
+      "name": "opening_hours",
+      "description": "Opening hours, OpenStreetMap opening_hours syntax",
+      "fill_pct_full_dataset": "48.8"
+    },
+    {
+      "name": "email",
+      "description": "Email address of the location",
+      "fill_pct_full_dataset": "5.5"
+    },
+    {
+      "name": "facebook",
+      "description": "Facebook page of the location",
+      "fill_pct_full_dataset": "9.1"
+    },
+    {
+      "name": "twitter",
+      "description": "X (Twitter) account of the location or brand",
+      "fill_pct_full_dataset": "6.1"
+    },
+    {
+      "name": "host_location",
+      "description": "Brand of the site the point sits in, e.g. the store a parcel locker or ATM is in",
+      "fill_pct_full_dataset": "7.2"
+    },
+    {
+      "name": "figi",
+      "description": "FIGI of the company's primary US listing",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "composite_figi",
+      "description": "Composite FIGI of the primary listing (all US venues)",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "share_class_figi",
+      "description": "Share-class FIGI of the primary listing (worldwide)",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "bloomberg_ticker",
+      "description": "Primary ticker in terminal style, e.g. \"WMT US Equity\"",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "sector",
+      "description": "Broad sector derived from the SIC code; not GICS",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "sic_division",
+      "description": "SIC division (letter and name) of the SIC code",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "revenue",
+      "description": "Total revenue of the latest fiscal year on file, as reported",
+      "fill_pct_full_dataset": "98.6"
+    },
+    {
+      "name": "net_income",
+      "description": "Net income of the same fiscal year, as reported",
+      "fill_pct_full_dataset": "98.7"
+    },
+    {
+      "name": "total_assets",
+      "description": "Total assets at the end of the same fiscal year, as reported",
+      "fill_pct_full_dataset": "98.7"
+    },
+    {
+      "name": "financials_period_end",
+      "description": "Last day of the fiscal year the three figures cover",
+      "fill_pct_full_dataset": "98.7"
+    },
+    {
+      "name": "financials_currency",
+      "description": "Currency of the three figures (ISO 4217)",
+      "fill_pct_full_dataset": "98.7"
+    },
+    {
+      "name": "shares_outstanding",
+      "description": "Shares outstanding, all common classes added together",
+      "fill_pct_full_dataset": "90.5"
+    },
+    {
+      "name": "shares_outstanding_date",
+      "description": "Date of the share count",
+      "fill_pct_full_dataset": "90.5"
+    },
+    {
+      "name": "public_float_usd",
+      "description": "Market value of shares held by non-affiliates, USD, from the annual report cover; not market capitalization. Empty where over three years old or not plausible",
+      "fill_pct_full_dataset": "80.8"
+    },
+    {
+      "name": "public_float_date",
+      "description": "Date of the public float",
+      "fill_pct_full_dataset": "80.8"
+    },
+    {
+      "name": "public_float_band",
+      "description": "Size band of the public float, not of market capitalization. Filled on the same rows as the public float",
+      "fill_pct_full_dataset": "80.8"
+    },
+    {
+      "name": "hq_address",
+      "description": "Street address of the principal office on file",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "hq_city",
+      "description": "City of the principal office",
+      "fill_pct_full_dataset": "99.3"
+    },
+    {
+      "name": "hq_state",
+      "description": "State of the principal office, US offices only",
+      "fill_pct_full_dataset": "81.0"
+    },
+    {
+      "name": "hq_postcode",
+      "description": "Postal code of the principal office",
+      "fill_pct_full_dataset": "96.3"
+    },
+    {
+      "name": "hq_country",
+      "description": "Country of the principal office, ISO 3166-1 alpha-2",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "hq_phone",
+      "description": "Phone number of the principal office",
+      "fill_pct_full_dataset": "96.9"
+    },
+    {
+      "name": "ein",
+      "description": "US employer identification number of the company",
+      "fill_pct_full_dataset": "79.3"
+    },
+    {
+      "name": "former_names",
+      "description": "Earlier registered names with the date each one ended",
+      "fill_pct_full_dataset": "63.4"
+    },
+    {
+      "name": "filer_category",
+      "description": "Large accelerated filer, Accelerated filer or Non-accelerated filer",
+      "fill_pct_full_dataset": "95.1"
+    },
+    {
+      "name": "is_smaller_reporting_company",
+      "description": "True for an SEC smaller reporting company",
+      "fill_pct_full_dataset": "95.2"
+    },
+    {
+      "name": "is_emerging_growth_company",
+      "description": "True for an emerging growth company",
+      "fill_pct_full_dataset": "95.2"
+    },
+    {
+      "name": "company_description",
+      "description": "Short description of the company",
+      "fill_pct_full_dataset": "95.5"
+    },
+    {
+      "name": "county_fips",
+      "description": "US county code (5-digit FIPS) at the coordinates",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "county_name",
+      "description": "US county or county equivalent at the coordinates",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "census_tract",
+      "description": "US census tract (11-digit GEOID) at the coordinates",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "census_block_group",
+      "description": "US census block group (12-digit GEOID)",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "cbsa_code",
+      "description": "Metropolitan or micropolitan area code; empty outside one",
+      "fill_pct_full_dataset": "56.2"
+    },
+    {
+      "name": "cbsa_name",
+      "description": "Metropolitan or micropolitan area name",
+      "fill_pct_full_dataset": "56.2"
+    },
+    {
+      "name": "cbsa_type",
+      "description": "Metropolitan or Micropolitan",
+      "fill_pct_full_dataset": "56.2"
+    },
+    {
+      "name": "place_fips",
+      "description": "US census place code (7-digit GEOID)",
+      "fill_pct_full_dataset": "51.2"
+    },
+    {
+      "name": "place_name",
+      "description": "Census place: incorporated city or census-designated place. Can differ from the postal city",
+      "fill_pct_full_dataset": "51.2"
+    },
+    {
+      "name": "admin1_code",
+      "description": "First-level area outside the US, ISO 3166-2 where one exists",
+      "fill_pct_full_dataset": "38.3"
+    },
+    {
+      "name": "admin1_name",
+      "description": "First-level area outside the US (state, province, region)",
+      "fill_pct_full_dataset": "38.3"
+    },
+    {
+      "name": "admin2_code",
+      "description": "Identifier of the second-level area outside the US",
+      "fill_pct_full_dataset": "28.5"
+    },
+    {
+      "name": "admin2_name",
+      "description": "Second-level area outside the US (county, district, ...)",
+      "fill_pct_full_dataset": "28.5"
+    },
+    {
+      "name": "admin2_level",
+      "description": "What the second level is in that country, e.g. Department",
+      "fill_pct_full_dataset": "25.4"
+    },
+    {
+      "name": "poi_match",
+      "description": "How poi_entity_id was found: id (carried over), name_distance (same name within 150 m), none. Empty where not checked (outside the US)",
+      "fill_pct_full_dataset": "59.4"
+    },
+    {
+      "name": "naics_code",
+      "description": "NAICS 2022 code of the place, 2 to 6 digits",
+      "fill_pct_full_dataset": "41.2"
+    },
+    {
+      "name": "naics_title",
+      "description": "Title of the NAICS code",
+      "fill_pct_full_dataset": "41.2"
+    },
+    {
+      "name": "location_confidence",
+      "description": "Precision of the coordinates: rooftop, building, street or approximate",
+      "fill_pct_full_dataset": "98.2"
+    },
+    {
+      "name": "shopping_center_id",
+      "description": "DevIntel Global POI id of the shopping center around it",
+      "fill_pct_full_dataset": "1.2"
+    },
+    {
+      "name": "shopping_center_name",
+      "description": "Shopping center the location is in",
+      "fill_pct_full_dataset": "1.2"
+    },
+    {
+      "name": "area_population",
+      "description": "People living in the census block group around the location, 2020-2024 estimate. US only",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "area_median_age",
+      "description": "Median age in the block group, or the census tract where the block group has none, 2020-2024 estimate. US only",
+      "fill_pct_full_dataset": "58.8"
+    },
+    {
+      "name": "area_median_income",
+      "description": "Median household income in USD in the block group, or the tract where the block group has none, 2020-2024 estimate. 250001 means 250,000 or more; 2499 means under 2,500. US only",
+      "fill_pct_full_dataset": "58.6"
+    },
+    {
+      "name": "area_median_home_value",
+      "description": "Median value in USD of owner-occupied homes in the census tract, 2020-2024 estimate. 2000001 means over 2,000,000; 9999 means under 10,000. US only",
+      "fill_pct_full_dataset": "57.4"
+    },
+    {
+      "name": "area_jobs",
+      "description": "Jobs located in the block group, 2024 (an older year in a few states). Empty where none are recorded. US only",
+      "fill_pct_full_dataset": "58.9"
+    },
+    {
+      "name": "area_retail_jobs",
+      "description": "Retail jobs located in the block group, 2024 (an older year in a few states). US only",
+      "fill_pct_full_dataset": "58.9"
+    },
+    {
+      "name": "county_avg_weekly_wage",
+      "description": "Average weekly wage in USD in the county, all industries, 2025. US only",
+      "fill_pct_full_dataset": "59.1"
+    },
+    {
+      "name": "walkability_score",
+      "description": "Walkability of the block group from 1 (least) to 20 (most), from 2017-2020 data. US only",
+      "fill_pct_full_dataset": "59.0"
+    },
+    {
+      "name": "county_new_business_applications",
+      "description": "Applications to start a business in the county in 2025. US only",
+      "fill_pct_full_dataset": "59.0"
+    },
+    {
+      "name": "workplace_injuries",
+      "description": "Work injuries and illnesses recorded at the location in 2025, as reported by the employer. Empty where no report was matched, which does not mean zero",
+      "fill_pct_full_dataset": "1.6"
+    },
+    {
+      "name": "nearest_own_location_miles",
+      "description": "Straight-line miles to the company's nearest other staffed location. Points within 50 metres count as the same site",
+      "fill_pct_full_dataset": "70.4"
+    },
+    {
+      "name": "own_locations_5mi",
+      "description": "The company's other staffed locations within 5 miles, same site left out",
+      "fill_pct_full_dataset": "70.6"
+    },
+    {
+      "name": "nearest_competitor_miles",
+      "description": "Straight-line miles to the nearest staffed location of another company in this table with the same 4-digit industry code. Companies not listed on a US exchange are not in the table. US only",
+      "fill_pct_full_dataset": "31.2"
+    },
+    {
+      "name": "competitors_1mi",
+      "description": "Staffed locations of other companies in this table with the same 4-digit industry code within 1 mile. US only",
+      "fill_pct_full_dataset": "31.2"
+    },
+    {
+      "name": "company_total_locations",
+      "description": "The company's staffed locations in this table; ATMs, charge points and other unstaffed points are left out",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "company_state_count",
+      "description": "US states, including DC, where the company has a staffed location in this table",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "company_country_count",
+      "description": "Countries where the company has a staffed location in this table",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "company_avg_area_income",
+      "description": "Average of area_median_income over the company's staffed US locations, in USD",
+      "fill_pct_full_dataset": "96.1"
+    },
+    {
+      "name": "lawsuits_as_defendant",
+      "description": "Federal civil lawsuits filed against the company, 2023 to 2026-09-30, counted where it is the first defendant named. A minimum: cases under a subsidiary's name can be missing. Empty means none found",
+      "fill_pct_full_dataset": "89.4"
+    },
+    {
+      "name": "class_action_lawsuits",
+      "description": "The part of those lawsuits filed as class actions, 2023 to 2026-09-30. A minimum: cases under a subsidiary's name can be missing. Empty means none found",
+      "fill_pct_full_dataset": "74.5"
+    },
+    {
+      "name": "benefit_plan_employees",
+      "description": "Active members of the company's largest US benefit plan, newest plan year on file (2023 to 2025). Not total headcount",
+      "fill_pct_full_dataset": "52.1"
+    },
+    {
+      "name": "pollution_sites_in_violation",
+      "description": "US sites of the company with an environmental violation on record at 2026-12-13",
+      "fill_pct_full_dataset": "72.7"
+    },
+    {
+      "name": "pollution_penalties_5yr_usd",
+      "description": "Environmental penalties in USD at its US sites in the five years to 2026-12-13. A penalty shared with other defendants is counted in full",
+      "fill_pct_full_dataset": "72.7"
+    },
+    {
+      "name": "lobbying_spend_usd",
+      "description": "Federal lobbying spend in USD reported for 2024 to 2026",
+      "fill_pct_full_dataset": "72.2"
+    },
+    {
+      "name": "visa_applications",
+      "description": "H-1B work visa applications certified for the company, FY2026 (2025-10 to 2026-09). An application is not a hire",
+      "fill_pct_full_dataset": "61.6"
+    },
+    {
+      "name": "visa_median_salary_usd",
+      "description": "Median yearly salary in USD offered in those applications, FY2026 (2025-10 to 2026-09). Given from 3 applications up",
+      "fill_pct_full_dataset": "57.9"
+    },
+    {
+      "name": "labor_complaints",
+      "description": "Unfair labor practice charges filed against the company, 2024 to 2026 (to 14 Dec). A charge is an allegation, not a finding",
+      "fill_pct_full_dataset": "51.4"
+    },
+    {
+      "name": "fda_inspections_5yr",
+      "description": "Federal food and drug inspections of the company's sites, 2021-12-15 to 2026-12-11",
+      "fill_pct_full_dataset": "15.7"
+    },
+    {
+      "name": "fda_serious_outcomes_5yr",
+      "description": "The part of those inspections that led to official action, the most serious result, 2021-12-15 to 2026-12-11",
+      "fill_pct_full_dataset": "15.7"
+    },
+    {
+      "name": "federal_contracts_usd",
+      "description": "US federal contract value in USD, FY2024 to FY2026. Only the 10,000 largest recipients of each year are covered, so empty does not mean zero",
+      "fill_pct_full_dataset": "26.7"
+    },
+    {
+      "name": "uninsured_deposits_usd",
+      "description": "Deposits above the insurance limit in USD at the company's US banks on 2026-09-30. Banks only",
+      "fill_pct_full_dataset": "13.6"
+    },
+    {
+      "name": "bad_loans_pct",
+      "description": "Share of loans 90 days late or no longer earning interest, in percent, at the company's US banks on 2026-09-30. Banks only",
+      "fill_pct_full_dataset": "13.6"
+    },
+    {
+      "name": "openings",
+      "description": "Reports of openings of the company's stores, plants or offices, 2024-01-01 to 2024-12-31. One opening can be in several reports. Reported, not confirmed",
+      "fill_pct_full_dataset": "55.0"
+    },
+    {
+      "name": "closings",
+      "description": "Reports of closings, 2024-01-01 to 2024-12-31. One closing can be in several reports. Reported, not confirmed",
+      "fill_pct_full_dataset": "55.0"
+    },
+    {
+      "name": "layoffs",
+      "description": "Reports of layoffs, 2024-01-01 to 2024-12-31. One layoff can be in several reports. Reported, not confirmed",
+      "fill_pct_full_dataset": "55.0"
+    },
+    {
+      "name": "last_opening_date",
+      "description": "Date of the latest opening report, 2024-01-01 to 2024-12-31. Reported, not confirmed",
+      "fill_pct_full_dataset": "47.3"
+    },
+    {
+      "name": "last_closing_date",
+      "description": "Date of the latest closing report, 2024-01-01 to 2024-12-31. Reported, not confirmed",
+      "fill_pct_full_dataset": "41.3"
+    },
+    {
+      "name": "last_layoff_date",
+      "description": "Date of the latest layoff report, 2024-01-01 to 2024-12-31. Reported, not confirmed",
+      "fill_pct_full_dataset": "21.2"
+    },
+    {
+      "name": "support_level",
+      "description": "How the report in latest_link is backed up: single report, several reports, or official notice nearby (a layoff notice of the company within 60 days, not proven to be the same event)",
+      "fill_pct_full_dataset": "55.0"
+    }
+  ]
+}

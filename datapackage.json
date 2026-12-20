@@ -1,0 +1,665 @@
+{
+  "name": "devintel-public-company-locations-sample",
+  "title": "Public-Company Locations Sample: 100 Store, Branch and Office Locations of 25 Listed Companies",
+  "homepage": "https://devintel.io/public-company-data",
+  "keywords": [
+    "public company locations",
+    "store locations by ticker",
+    "alternative data",
+    "listed companies",
+    "store counts",
+    "geospatial"
+  ],
+  "licenses": [
+    {
+      "name": "DevIntel-Data-License",
+      "path": "https://devintel.io/data-license",
+      "title": "DevIntel Data License (free sample for evaluation)"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "DevIntel (Devintel LLC)",
+      "path": "https://devintel.io",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "public-company-locations-sample",
+      "path": "data/public_company_locations_sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "location_id",
+            "type": "string",
+            "description": "Identifier of the location row"
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company name as registered with the SEC"
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Primary stock ticker"
+          },
+          {
+            "name": "all_tickers",
+            "type": "string",
+            "description": "All tickers of the company, separated by \"; \" (units, warrants and other classes included)"
+          },
+          {
+            "name": "exchange",
+            "type": "string",
+            "description": "Exchange of the primary listing: NYSE, Nasdaq, TXSE or CBOE"
+          },
+          {
+            "name": "cik",
+            "type": "string",
+            "description": "SEC Central Index Key of the company, 10 digits"
+          },
+          {
+            "name": "lei",
+            "type": "string",
+            "description": "Legal Entity Identifier of the company"
+          },
+          {
+            "name": "isin",
+            "type": "string",
+            "description": "ISIN of the primary listing"
+          },
+          {
+            "name": "sic",
+            "type": "string",
+            "description": "SEC Standard Industrial Classification code of the company"
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "Title of the SIC code"
+          },
+          {
+            "name": "company_type",
+            "type": "string",
+            "description": "operating company, foreign filer, blank check company, or no annual report on file"
+          },
+          {
+            "name": "state_of_incorporation",
+            "type": "string",
+            "description": "State or country of incorporation, as filed with the SEC"
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "string",
+            "description": "Month and day the fiscal year ends, MMDD"
+          },
+          {
+            "name": "latest_annual_report",
+            "type": "string",
+            "description": "Form of the latest annual report: 10-K, 20-F, 40-F or 10-KT"
+          },
+          {
+            "name": "latest_annual_period",
+            "type": "string",
+            "description": "Period end of the latest annual report"
+          },
+          {
+            "name": "company_website",
+            "type": "string",
+            "description": "Company's main website"
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand the location trades under"
+          },
+          {
+            "name": "location_name",
+            "type": "string",
+            "description": "Name of the location"
+          },
+          {
+            "name": "store_number",
+            "type": "string",
+            "description": "Company's own store or branch number"
+          },
+          {
+            "name": "location_type",
+            "type": "string",
+            "description": "Kind of location, e.g. fast_food, branch, fuel, atm, hotel"
+          },
+          {
+            "name": "unstaffed_point",
+            "type": "string",
+            "description": "True for ATMs, charge points, parcel lockers and other points without staff"
+          },
+          {
+            "name": "detail_level",
+            "type": "string",
+            "description": "full: a store-level record with its attributes; basic: an office or site with address and coordinates only"
+          },
+          {
+            "name": "address",
+            "type": "string",
+            "description": "Street address of the location"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State, province or region code"
+          },
+          {
+            "name": "postcode",
+            "type": "string",
+            "description": "Postal code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, ISO 3166-1 alpha-2"
+          },
+          {
+            "name": "latitude",
+            "type": "string",
+            "description": "Latitude, WGS84"
+          },
+          {
+            "name": "longitude",
+            "type": "string",
+            "description": "Longitude, WGS84"
+          },
+          {
+            "name": "building_polygon",
+            "type": "string",
+            "description": "Outline of the building at or nearest to the location, WKT"
+          },
+          {
+            "name": "poi_entity_id",
+            "type": "string",
+            "description": "Id of the same place in the DevIntel Global POI dataset"
+          },
+          {
+            "name": "phone",
+            "type": "string",
+            "description": "Phone number of the location"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Web page of the location"
+          },
+          {
+            "name": "opening_hours",
+            "type": "string",
+            "description": "Opening hours, OpenStreetMap opening_hours syntax"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "description": "Email address of the location"
+          },
+          {
+            "name": "facebook",
+            "type": "string",
+            "description": "Facebook page of the location"
+          },
+          {
+            "name": "twitter",
+            "type": "string",
+            "description": "X (Twitter) account of the location or brand"
+          },
+          {
+            "name": "host_location",
+            "type": "string",
+            "description": "Brand of the site the point sits in, e.g. the store a parcel locker or ATM is in"
+          },
+          {
+            "name": "figi",
+            "type": "string",
+            "description": "FIGI of the company's primary US listing"
+          },
+          {
+            "name": "composite_figi",
+            "type": "string",
+            "description": "Composite FIGI of the primary listing (all US venues)"
+          },
+          {
+            "name": "share_class_figi",
+            "type": "string",
+            "description": "Share-class FIGI of the primary listing (worldwide)"
+          },
+          {
+            "name": "bloomberg_ticker",
+            "type": "string",
+            "description": "Primary ticker in terminal style, e.g. \"WMT US Equity\""
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Broad sector derived from the SIC code; not GICS"
+          },
+          {
+            "name": "sic_division",
+            "type": "string",
+            "description": "SIC division (letter and name) of the SIC code"
+          },
+          {
+            "name": "revenue",
+            "type": "string",
+            "description": "Total revenue of the latest fiscal year on file, as reported"
+          },
+          {
+            "name": "net_income",
+            "type": "string",
+            "description": "Net income of the same fiscal year, as reported"
+          },
+          {
+            "name": "total_assets",
+            "type": "string",
+            "description": "Total assets at the end of the same fiscal year, as reported"
+          },
+          {
+            "name": "financials_period_end",
+            "type": "string",
+            "description": "Last day of the fiscal year the three figures cover"
+          },
+          {
+            "name": "financials_currency",
+            "type": "string",
+            "description": "Currency of the three figures (ISO 4217)"
+          },
+          {
+            "name": "shares_outstanding",
+            "type": "string",
+            "description": "Shares outstanding, all common classes added together"
+          },
+          {
+            "name": "shares_outstanding_date",
+            "type": "string",
+            "description": "Date of the share count"
+          },
+          {
+            "name": "public_float_usd",
+            "type": "string",
+            "description": "Market value of shares held by non-affiliates, USD, from the annual report cover; not market capitalization. Empty where over three years old or not plausible"
+          },
+          {
+            "name": "public_float_date",
+            "type": "string",
+            "description": "Date of the public float"
+          },
+          {
+            "name": "public_float_band",
+            "type": "string",
+            "description": "Size band of the public float, not of market capitalization. Filled on the same rows as the public float"
+          },
+          {
+            "name": "hq_address",
+            "type": "string",
+            "description": "Street address of the principal office on file"
+          },
+          {
+            "name": "hq_city",
+            "type": "string",
+            "description": "City of the principal office"
+          },
+          {
+            "name": "hq_state",
+            "type": "string",
+            "description": "State of the principal office, US offices only"
+          },
+          {
+            "name": "hq_postcode",
+            "type": "string",
+            "description": "Postal code of the principal office"
+          },
+          {
+            "name": "hq_country",
+            "type": "string",
+            "description": "Country of the principal office, ISO 3166-1 alpha-2"
+          },
+          {
+            "name": "hq_phone",
+            "type": "string",
+            "description": "Phone number of the principal office"
+          },
+          {
+            "name": "ein",
+            "type": "string",
+            "description": "US employer identification number of the company"
+          },
+          {
+            "name": "former_names",
+            "type": "string",
+            "description": "Earlier registered names with the date each one ended"
+          },
+          {
+            "name": "filer_category",
+            "type": "string",
+            "description": "Large accelerated filer, Accelerated filer or Non-accelerated filer"
+          },
+          {
+            "name": "is_smaller_reporting_company",
+            "type": "string",
+            "description": "True for an SEC smaller reporting company"
+          },
+          {
+            "name": "is_emerging_growth_company",
+            "type": "string",
+            "description": "True for an emerging growth company"
+          },
+          {
+            "name": "company_description",
+            "type": "string",
+            "description": "Short description of the company"
+          },
+          {
+            "name": "county_fips",
+            "type": "string",
+            "description": "US county code (5-digit FIPS) at the coordinates"
+          },
+          {
+            "name": "county_name",
+            "type": "string",
+            "description": "US county or county equivalent at the coordinates"
+          },
+          {
+            "name": "census_tract",
+            "type": "string",
+            "description": "US census tract (11-digit GEOID) at the coordinates"
+          },
+          {
+            "name": "census_block_group",
+            "type": "string",
+            "description": "US census block group (12-digit GEOID)"
+          },
+          {
+            "name": "cbsa_code",
+            "type": "string",
+            "description": "Metropolitan or micropolitan area code; empty outside one"
+          },
+          {
+            "name": "cbsa_name",
+            "type": "string",
+            "description": "Metropolitan or micropolitan area name"
+          },
+          {
+            "name": "cbsa_type",
+            "type": "string",
+            "description": "Metropolitan or Micropolitan"
+          },
+          {
+            "name": "place_fips",
+            "type": "string",
+            "description": "US census place code (7-digit GEOID)"
+          },
+          {
+            "name": "place_name",
+            "type": "string",
+            "description": "Census place: incorporated city or census-designated place. Can differ from the postal city"
+          },
+          {
+            "name": "admin1_code",
+            "type": "string",
+            "description": "First-level area outside the US, ISO 3166-2 where one exists"
+          },
+          {
+            "name": "admin1_name",
+            "type": "string",
+            "description": "First-level area outside the US (state, province, region)"
+          },
+          {
+            "name": "admin2_code",
+            "type": "string",
+            "description": "Identifier of the second-level area outside the US"
+          },
+          {
+            "name": "admin2_name",
+            "type": "string",
+            "description": "Second-level area outside the US (county, district, ...)"
+          },
+          {
+            "name": "admin2_level",
+            "type": "string",
+            "description": "What the second level is in that country, e.g. Department"
+          },
+          {
+            "name": "poi_match",
+            "type": "string",
+            "description": "How poi_entity_id was found: id (carried over), name_distance (same name within 150 m), none. Empty where not checked (outside the US)"
+          },
+          {
+            "name": "naics_code",
+            "type": "string",
+            "description": "NAICS 2022 code of the place, 2 to 6 digits"
+          },
+          {
+            "name": "naics_title",
+            "type": "string",
+            "description": "Title of the NAICS code"
+          },
+          {
+            "name": "location_confidence",
+            "type": "string",
+            "description": "Precision of the coordinates: rooftop, building, street or approximate"
+          },
+          {
+            "name": "shopping_center_id",
+            "type": "string",
+            "description": "DevIntel Global POI id of the shopping center around it"
+          },
+          {
+            "name": "shopping_center_name",
+            "type": "string",
+            "description": "Shopping center the location is in"
+          },
+          {
+            "name": "area_population",
+            "type": "string",
+            "description": "People living in the census block group around the location, 2020-2024 estimate. US only"
+          },
+          {
+            "name": "area_median_age",
+            "type": "string",
+            "description": "Median age in the block group, or the census tract where the block group has none, 2020-2024 estimate. US only"
+          },
+          {
+            "name": "area_median_income",
+            "type": "string",
+            "description": "Median household income in USD in the block group, or the tract where the block group has none, 2020-2024 estimate. 250001 means 250,000 or more; 2499 means under 2,500. US only"
+          },
+          {
+            "name": "area_median_home_value",
+            "type": "string",
+            "description": "Median value in USD of owner-occupied homes in the census tract, 2020-2024 estimate. 2000001 means over 2,000,000; 9999 means under 10,000. US only"
+          },
+          {
+            "name": "area_jobs",
+            "type": "string",
+            "description": "Jobs located in the block group, 2024 (an older year in a few states). Empty where none are recorded. US only"
+          },
+          {
+            "name": "area_retail_jobs",
+            "type": "string",
+            "description": "Retail jobs located in the block group, 2024 (an older year in a few states). US only"
+          },
+          {
+            "name": "county_avg_weekly_wage",
+            "type": "string",
+            "description": "Average weekly wage in USD in the county, all industries, 2025. US only"
+          },
+          {
+            "name": "walkability_score",
+            "type": "string",
+            "description": "Walkability of the block group from 1 (least) to 20 (most), from 2017-2020 data. US only"
+          },
+          {
+            "name": "county_new_business_applications",
+            "type": "string",
+            "description": "Applications to start a business in the county in 2025. US only"
+          },
+          {
+            "name": "workplace_injuries",
+            "type": "string",
+            "description": "Work injuries and illnesses recorded at the location in 2025, as reported by the employer. Empty where no report was matched, which does not mean zero"
+          },
+          {
+            "name": "nearest_own_location_miles",
+            "type": "string",
+            "description": "Straight-line miles to the company's nearest other staffed location. Points within 50 metres count as the same site"
+          },
+          {
+            "name": "own_locations_5mi",
+            "type": "string",
+            "description": "The company's other staffed locations within 5 miles, same site left out"
+          },
+          {
+            "name": "nearest_competitor_miles",
+            "type": "string",
+            "description": "Straight-line miles to the nearest staffed location of another company in this table with the same 4-digit industry code. Companies not listed on a US exchange are not in the table. US only"
+          },
+          {
+            "name": "competitors_1mi",
+            "type": "string",
+            "description": "Staffed locations of other companies in this table with the same 4-digit industry code within 1 mile. US only"
+          },
+          {
+            "name": "company_total_locations",
+            "type": "string",
+            "description": "The company's staffed locations in this table; ATMs, charge points and other unstaffed points are left out"
+          },
+          {
+            "name": "company_state_count",
+            "type": "string",
+            "description": "US states, including DC, where the company has a staffed location in this table"
+          },
+          {
+            "name": "company_country_count",
+            "type": "string",
+            "description": "Countries where the company has a staffed location in this table"
+          },
+          {
+            "name": "company_avg_area_income",
+            "type": "string",
+            "description": "Average of area_median_income over the company's staffed US locations, in USD"
+          },
+          {
+            "name": "lawsuits_as_defendant",
+            "type": "string",
+            "description": "Federal civil lawsuits filed against the company, 2023 to 2026-09-30, counted where it is the first defendant named. A minimum: cases under a subsidiary's name can be missing. Empty means none found"
+          },
+          {
+            "name": "class_action_lawsuits",
+            "type": "string",
+            "description": "The part of those lawsuits filed as class actions, 2023 to 2026-09-30. A minimum: cases under a subsidiary's name can be missing. Empty means none found"
+          },
+          {
+            "name": "benefit_plan_employees",
+            "type": "string",
+            "description": "Active members of the company's largest US benefit plan, newest plan year on file (2023 to 2025). Not total headcount"
+          },
+          {
+            "name": "pollution_sites_in_violation",
+            "type": "string",
+            "description": "US sites of the company with an environmental violation on record at 2026-12-13"
+          },
+          {
+            "name": "pollution_penalties_5yr_usd",
+            "type": "string",
+            "description": "Environmental penalties in USD at its US sites in the five years to 2026-12-13. A penalty shared with other defendants is counted in full"
+          },
+          {
+            "name": "lobbying_spend_usd",
+            "type": "string",
+            "description": "Federal lobbying spend in USD reported for 2024 to 2026"
+          },
+          {
+            "name": "visa_applications",
+            "type": "string",
+            "description": "H-1B work visa applications certified for the company, FY2026 (2025-10 to 2026-09). An application is not a hire"
+          },
+          {
+            "name": "visa_median_salary_usd",
+            "type": "string",
+            "description": "Median yearly salary in USD offered in those applications, FY2026 (2025-10 to 2026-09). Given from 3 applications up"
+          },
+          {
+            "name": "labor_complaints",
+            "type": "string",
+            "description": "Unfair labor practice charges filed against the company, 2024 to 2026 (to 14 Dec). A charge is an allegation, not a finding"
+          },
+          {
+            "name": "fda_inspections_5yr",
+            "type": "string",
+            "description": "Federal food and drug inspections of the company's sites, 2021-12-15 to 2026-12-11"
+          },
+          {
+            "name": "fda_serious_outcomes_5yr",
+            "type": "string",
+            "description": "The part of those inspections that led to official action, the most serious result, 2021-12-15 to 2026-12-11"
+          },
+          {
+            "name": "federal_contracts_usd",
+            "type": "string",
+            "description": "US federal contract value in USD, FY2024 to FY2026. Only the 10,000 largest recipients of each year are covered, so empty does not mean zero"
+          },
+          {
+            "name": "uninsured_deposits_usd",
+            "type": "string",
+            "description": "Deposits above the insurance limit in USD at the company's US banks on 2026-09-30. Banks only"
+          },
+          {
+            "name": "bad_loans_pct",
+            "type": "string",
+            "description": "Share of loans 90 days late or no longer earning interest, in percent, at the company's US banks on 2026-09-30. Banks only"
+          },
+          {
+            "name": "openings",
+            "type": "string",
+            "description": "Reports of openings of the company's stores, plants or offices, 2024-01-01 to 2024-12-31. One opening can be in several reports. Reported, not confirmed"
+          },
+          {
+            "name": "closings",
+            "type": "string",
+            "description": "Reports of closings, 2024-01-01 to 2024-12-31. One closing can be in several reports. Reported, not confirmed"
+          },
+          {
+            "name": "layoffs",
+            "type": "string",
+            "description": "Reports of layoffs, 2024-01-01 to 2024-12-31. One layoff can be in several reports. Reported, not confirmed"
+          },
+          {
+            "name": "last_opening_date",
+            "type": "string",
+            "description": "Date of the latest opening report, 2024-01-01 to 2024-12-31. Reported, not confirmed"
+          },
+          {
+            "name": "last_closing_date",
+            "type": "string",
+            "description": "Date of the latest closing report, 2024-01-01 to 2024-12-31. Reported, not confirmed"
+          },
+          {
+            "name": "last_layoff_date",
+            "type": "string",
+            "description": "Date of the latest layoff report, 2024-01-01 to 2024-12-31. Reported, not confirmed"
+          },
+          {
+            "name": "support_level",
+            "type": "string",
+            "description": "How the report in latest_link is backed up: single report, several reports, or official notice nearby (a layoff notice of the company within 60 days, not proven to be the same event)"
+          }
+        ]
+      }
+    }
+  ]
+}
